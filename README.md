@@ -39,10 +39,11 @@ Linear Regression was selected as the final model. A simple guess using the aver
 Actual score was 65 and the model predicted 64.53, an error of less than 0.5 marks.
 
 ## Stretch Tasks
-- S1 Classification: Grouped students into "needs support" (below 65) or not. Decision Tree accuracy was 0.84, precision 0.66, recall 0.48. It missed 142 students who needed support.
-- S2 Overfitting check: Training MAE 0.5 and test MAE 0.45 are very close, so the model is not overfitting.
-- S3 Random Forest: MAE 1.18, worse than Linear Regression, so I kept Linear Regression.
-- S5 Fairness check: Average error 0.49 for Female students and 0.42 for Male students. The difference is small.
+- S1 The other kind of model: Grouped students into "needs support" (below 65) or not. Decision Tree accuracy was 0.84.
+- S2 Two models: Random Forest MAE 1.18, worse than Linear Regression MAE 0.45 on the same split, so I kept Linear Regression.
+- S3 Learning or memorising: Training MAE 0.5 and test MAE 0.45 are very close, so the model is not overfitting.
+- S4 Which mistakes matter: Precision 0.66, recall 0.48. It missed 142 students who needed support, which is worse because those students may not get help.
+- S5 Is it fair: Average error 0.49 for Female students and 0.42 for Male students. The difference is small.
 
 ## Recommendations
 1. Support attendance and study time.
